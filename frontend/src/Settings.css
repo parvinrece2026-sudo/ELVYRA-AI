@@ -1,0 +1,285 @@
+
+.settings-page {
+  width: 100%;
+  padding: 28px;
+  color: #26352e;
+  box-sizing: border-box;
+}
+
+.settings-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.settings-eyebrow {
+  color: #16865b;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.settings-header h1 {
+  margin: 8px 0;
+  font-size: 30px;
+}
+
+.settings-header p,
+.settings-card-heading p {
+  color: #78857e;
+  margin: 5px 0 0;
+}
+
+.settings-header-icon {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #16865b;
+  background: #e7f5ed;
+  border-radius: 16px;
+}
+
+.settings-card {
+  background: #ffffff;
+  border: 1px solid #e7eee9;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 15px rgba(30, 70, 45, 0.04);
+}
+
+.settings-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.settings-icon {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #16865b;
+  background: #e9f6ef;
+  border-radius: 12px;
+}
+
+.settings-card-heading h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.settings-page label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 9px;
+}
+
+.settings-page select {
+  width: 100%;
+  max-width: 420px;
+  padding: 12px 14px;
+  border: 1px solid #dce7df;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #26352e;
+  font-size: 14px;
+  outline: none;
+}
+
+.settings-page select:focus {
+  border-color: #16865b;
+  box-shadow: 0 0 0 3px rgba(22, 134, 91, 0.1);
+}
+
+.settings-note {
+  color: #7b8981;
+  font-size: 12px;
+  margin-top: 12px;
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+.settings-preview {
+  margin-top: 22px;
+  padding: 18px;
+  background: #f5faf6;
+  border: 1px solid #e5f0e8;
+  border-radius: 12px;
+}
+
+.settings-preview span {
+  color: #16865b;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.settings-preview p {
+  margin: 12px 0 6px;
+  font-weight: 700;
+}
+
+.settings-preview small {
+  color: #77847c;
+}
+
+.settings-page.text-large {
+  font-size: 17px;
+}
+
+.settings-page.text-large .settings-preview p {
+  font-size: 20px;
+}
+
+.settings-page.text-extra-large {
+  font-size: 19px;
+}
+
+.settings-page.text-extra-large .settings-preview p {
+  font-size: 23px;
+}
+
+.settings-information {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.settings-information > div {
+  padding: 16px;
+  background: #f7faf8;
+  border-radius: 10px;
+}
+
+.settings-information strong {
+  font-size: 14px;
+}
+
+.settings-information p {
+  color: #78857e;
+  font-size: 13px;
+  margin: 7px 0 0;
+  line-height: 1.5;
+}
+
+.settings-warning {
+  margin-top: 18px;
+  padding: 14px;
+  color: #805d19;
+  background: #fff8e8;
+  border: 1px solid #f5e5bd;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.settings-about {
+  padding: 18px;
+  background: #f5faf6;
+  border-radius: 12px;
+}
+
+.settings-about h3 {
+  margin: 0 0 8px;
+  color: #16865b;
+  font-size: 21px;
+}
+
+.settings-about p {
+  margin: 0 0 10px;
+  color: #526159;
+}
+
+.settings-about span {
+  color: #87938b;
+  font-size: 12px;
+}
+
+.settings-disclaimer {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 16px;
+  padding: 15px;
+  color: #53675b;
+  background: #edf6f0;
+  border-radius: 10px;
+}
+
+.settings-disclaimer svg {
+  flex-shrink: 0;
+  color: #16865b;
+}
+
+.settings-disclaimer p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.settings-save-area {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.settings-saved-message {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #16865b;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.settings-save-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 22px;
+  color: #ffffff;
+  background: #16865b;
+  border: none;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.settings-save-button:hover {
+  background: #106b47;
+}
+
+@media (max-width: 700px) {
+  .settings-page {
+    padding: 16px;
+  }
+
+  .settings-header h1 {
+    font-size: 25px;
+  }
+
+  .settings-card {
+    padding: 18px;
+  }
+
+  .settings-information {
+    grid-template-columns: 1fr;
+  }
+
+  .settings-save-area {
+    justify-content: flex-start;
+  }
+}

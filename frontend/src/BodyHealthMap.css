@@ -1,0 +1,449 @@
+health css
+.health-map-page {
+  padding: 28px;
+  color: #26372c;
+  background: #f6faf7;
+  min-height: 100vh;
+}
+
+.health-map-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.health-map-eyebrow {
+  color: #648b76;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.health-map-header h1 {
+  margin: 8px 0;
+  font-size: 30px;
+}
+
+.health-map-header p,
+.health-map-card-heading p {
+  color: #78877e;
+  margin: 0;
+  font-size: 14px;
+}
+
+.health-map-header-icon,
+.record-icon {
+  background: #e1f0e8;
+  color: #39765b;
+  padding: 15px;
+  border-radius: 14px;
+}
+
+.health-map-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.health-map-card {
+  background: #ffffff;
+  border: 1px solid #e4eee8;
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 5px 20px rgba(39, 75, 54, 0.04);
+  min-width: 0;
+}
+
+.health-map-card-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.health-map-card-heading h2 {
+  font-size: 19px;
+  margin: 0 0 7px;
+}
+
+.reset-button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid #dce9e1;
+  background: white;
+  color: #547664;
+  border-radius: 9px;
+  padding: 9px 12px;
+  cursor: pointer;
+}
+
+.body-view-tabs {
+  display: flex;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.body-view-tabs button {
+  flex: 1;
+  padding: 11px;
+  border: 1px solid #dce9e1;
+  border-radius: 9px;
+  background: #f7faf8;
+  color: #547664;
+  cursor: pointer;
+}
+
+.body-view-tabs button.active {
+  background: #39765b;
+  border-color: #39765b;
+  color: white;
+}
+
+.body-diagram {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 15px 0;
+  padding: 15px;
+  border-radius: 15px;
+  background: linear-gradient(145deg, #f7fbf9, #edf5f1);
+}
+
+.human-body-svg {
+  display: block;
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+}
+
+.body-shape {
+  fill: url(#bodyGradient);
+  stroke: #648f80;
+  stroke-width: 2.2;
+  stroke-linejoin: round;
+}
+
+.body-marker {
+  cursor: pointer;
+  outline: none;
+}
+
+.body-marker-circle {
+  fill: #6b9d84;
+  stroke: white;
+  stroke-width: 3;
+  transition: 0.2s;
+}
+
+.body-marker-circle.selected {
+  fill: #e18b52;
+  stroke: #fff0df;
+  stroke-width: 5;
+}
+
+.marker-hit-area {
+  fill: transparent;
+}
+
+.body-diagram-hint {
+  color: #71877a;
+  font-size: 12px;
+  text-align: center;
+}
+
+.body-area-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.area-chip {
+  border: 1px solid #dce9e1;
+  background: #f8fbf9;
+  color: #547664;
+  border-radius: 20px;
+  padding: 8px 12px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.area-chip.active {
+  background: #39765b;
+  color: white;
+  border-color: #39765b;
+}
+
+.observation-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.health-form-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #405b4b;
+  margin-top: 5px;
+}
+
+.selected-area-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #edf6f0;
+  border: 1px solid #dcebe1;
+  border-radius: 10px;
+  padding: 12px;
+  color: #39765b;
+  font-weight: 600;
+}
+
+.observation-card textarea,
+.observation-card select {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #dce7df;
+  border-radius: 10px;
+  padding: 12px;
+  font: inherit;
+  font-size: 13px;
+  color: #354b3d;
+  background: #fbfdfb;
+  outline: none;
+}
+
+.observation-card textarea:focus,
+.observation-card select:focus {
+  border-color: #6b9d84;
+  box-shadow: 0 0 0 3px rgba(107, 157, 132, 0.1);
+}
+
+.observation-card textarea {
+  resize: vertical;
+}
+
+.symptom-preview-card {
+  background: #f8fcf9;
+  border: 1px solid #dcebe1;
+  border-radius: 14px;
+  padding: 16px;
+  margin-top: 10px;
+}
+
+.symptom-preview-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #39765b;
+  margin-bottom: 15px;
+}
+
+.symptom-preview-heading h3 {
+  font-size: 15px;
+  margin: 0 0 4px;
+}
+
+.symptom-preview-heading p {
+  color: #84938a;
+  font-size: 11px;
+  margin: 0;
+}
+
+.symptom-preview-row {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 10px 0;
+  border-bottom: 1px solid #e6efe9;
+}
+
+.symptom-preview-row span {
+  color: #84938a;
+  font-size: 11px;
+}
+
+.symptom-preview-row strong {
+  color: #354b3d;
+  font-size: 13px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.symptom-basic-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: #edf6f0;
+  color: #39765b;
+  padding: 12px;
+  border-radius: 10px;
+  margin-top: 14px;
+}
+
+.symptom-basic-info svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.symptom-basic-info p {
+  color: #547664;
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.symptom-next-step {
+  color: #547664;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.6;
+  margin: 13px 0 0;
+}
+
+.save-observation-button,
+.ask-ai-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  padding: 13px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 5px;
+  transition: 0.2s;
+}
+
+.save-observation-button {
+  background: #39765b;
+  color: white;
+}
+
+.save-observation-button:hover {
+  background: #2e634a;
+}
+
+.ask-ai-button {
+  background: #edf6f0;
+  color: #39765b;
+}
+
+.ask-ai-button:not(:disabled):hover {
+  background: #dceee3;
+  transform: translateY(-1px);
+}
+
+.ask-ai-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.guidance-text {
+  color: #39765b;
+  background: #edf6f0;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.records-card {
+  margin-top: 22px;
+}
+
+.records-count {
+  color: #39765b;
+  background: #edf6f0;
+  border-radius: 20px;
+  padding: 7px 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.empty-records {
+  text-align: center;
+  color: #91a297;
+  padding: 35px 10px;
+}
+
+.empty-records p {
+  font-size: 13px;
+}
+
+.records-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.record-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 15px;
+  border: 1px solid #e4eee8;
+  border-radius: 12px;
+}
+
+.record-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.record-details h3 {
+  margin: 0 0 6px;
+  font-size: 15px;
+}
+
+.record-details p {
+  margin: 0 0 7px;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.record-details span,
+.record-details small {
+  display: block;
+  color: #84938a;
+  font-size: 11px;
+  margin-top: 5px;
+}
+
+.delete-record-button {
+  border: none;
+  background: #fff1ef;
+  color: #c36c5f;
+  border-radius: 8px;
+  padding: 9px;
+  cursor: pointer;
+}
+
+@media (max-width: 800px) {
+  .health-map-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .health-map-page {
+    padding: 15px;
+  }
+}
+
+@media (max-width: 450px) {
+  .health-map-header h1 {
+    font-size: 24px;
+  }
+
+  .health-map-card {
+    padding: 15px;
+  }
+
+  .health-map-header-icon {
+    padding: 11px;
+  }
+}

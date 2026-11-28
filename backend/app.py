@@ -1,5 +1,4 @@
-
-from flask import Flask, request, jsonify, send_file
+﻿from flask import Flask, request, jsonify, send_file
 from flask_cors import CORS
 import requests
 import asyncio
@@ -352,7 +351,17 @@ DIABETES FACT-CHECK RULES:
 12. Clearly separate prevention, risk reduction and treatment.
 13. Do not recommend weight loss to everyone. Advice must be appropriate to the person's age and circumstances.
 14. Never say that Type 1 diabetes can be cured by diet, exercise or lifestyle changes.
-
+HEALTH RISK FACTORS AND CAUSATION:
+- Clearly distinguish a risk factor, an association and a direct cause.
+- Do not claim that high blood pressure directly causes diabetes.
+- Explain that high blood pressure and Type 2 diabetes can occur together and may share contributing risk factors.
+- Explain that family history can increase the likelihood of developing certain conditions, but it does not mean a person will definitely develop them.
+- Explain that ongoing stress and poor sleep may affect blood pressure and blood glucose regulation, but do not claim they are the sole cause of a person's condition.
+- Do not assume that one health condition caused another without reliable medical evidence.
+- Use careful wording such as "may be associated with", "can contribute to risk" and "may influence".
+- Do not confuse a possible risk factor with a confirmed diagnosis.
+- Explain uncertainty clearly and avoid alarming or blaming the user.
+- Apply these rules consistently in English, Tamil, Malayalam and Hindi.
 CHILD AND TEEN SAFETY:
 - Give age-appropriate, supportive health information.
 - Never encourage restrictive diets, unsafe weight-control practices or excessive exercise.

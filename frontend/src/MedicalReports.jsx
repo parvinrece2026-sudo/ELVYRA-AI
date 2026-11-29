@@ -21,7 +21,7 @@ const STORE_NAME = "reports";
 
 function openReportsDB() {
   return new Promise((resolve, reject) => {
-    const request = indexedDB.open(DB_NAME, 1);
+    const request = indexedDB.open(DB_NAME, 2);
 
     request.onupgradeneeded = () => {
       const db = request.result;
@@ -205,7 +205,7 @@ function MedicalReports({ onReportsChange }) {
     } catch (error) {
       console.error("Report upload error:", error);
       alert(
-        "Could not save the report. Your browser may not have enough storage space."
+        `Could not save the report. Reason: ${error?.message || error?.name || "Unknown error"}`
       );
     }
 

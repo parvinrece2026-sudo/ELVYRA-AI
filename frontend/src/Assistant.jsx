@@ -154,7 +154,17 @@ function Assistant({ initialHealthRequest }) {
         })
       });
 
-      const data = await response.json();
+      let data;
+
+      try {
+        data = await response.json();
+      } catch {
+        throw new Error(
+          response.ok
+            ? "ELVYRA AI returned an unreadable response. Please try again."
+            : "ELVYRA AI is temporarily unavailable. Please try again."
+        );
+      }
 
       if (!response.ok) {
         throw new Error(data.error || "Unable to get an AI response.");
@@ -173,7 +183,7 @@ function Assistant({ initialHealthRequest }) {
     } catch (error) {
       const errorMessage = {
         type: "bot",
-        text: `Unable to connect to ELVYRA AI. ${error.message}. Please check whether Flask backend and Ollama are running.`,
+        text: error instanceof TypeError ? "Sorry, ELVYRA AI could not connect. Please try again shortly." : (error.message || "Something went wrong. Please try again."),
         language: "English"
       };
 
@@ -272,8 +282,20 @@ Do not prescribe medicines.
       });
 
       if (!response.ok) {
-        const errorData = await response.json();
-        throw new Error(errorData.error || "Voice generation failed.");
+        let errorMessage = "Voice service is temporarily unavailable. Please try again.";
+
+        try {
+          const errorData = await response.json();
+
+          if (typeof errorData?.error === "string" && errorData.error.trim()) {
+            errorMessage = errorData.error;
+          }
+        } catch {
+          // Use the friendly fallback message.
+        }
+
+        throw new Error(errorMessage);
+
       }
 
       const audioBlob = await response.blob();

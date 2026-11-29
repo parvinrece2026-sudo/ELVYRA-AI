@@ -1,4 +1,4 @@
-﻿from flask import Flask, request, jsonify, send_file
+from flask import Flask, request, jsonify, send_file
 from flask_cors import CORS
 import requests
 import asyncio
@@ -9,6 +9,7 @@ import re
 from collections import Counter
 
 app = Flask(__name__)
+app.config["MAX_CONTENT_LENGTH"] = 1 * 1024 * 1024
 CORS(app)
 
 # --------------------------------------------------
@@ -997,7 +998,12 @@ def home():
 @app.route("/api/chat", methods=["POST"])
 def chat():
 
-    data = request.get_json(silent=True) or {}
+    data = request.get_json(silent=True)
+
+    if not isinstance(data, dict):
+        return jsonify({
+            "error": "Invalid request format. Please send a valid JSON object."
+        }), 400
 
     messages = data.get("messages", [])
 
@@ -1219,7 +1225,12 @@ def chat():
 @app.route("/api/speak", methods=["POST"])
 def speak():
 
-    data = request.get_json(silent=True) or {}
+    data = request.get_json(silent=True)
+
+    if not isinstance(data, dict):
+        return jsonify({
+            "error": "Invalid request format. Please send a valid JSON object."
+        }), 400
 
     text = data.get("text", "")
 
@@ -1358,3 +1369,4 @@ if __name__ == "__main__":
         port=5000,
         debug=False
     )
+
